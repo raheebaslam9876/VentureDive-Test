@@ -16,7 +16,7 @@ milestone.
 | 9 | DONE | Implement grounded chat and citations with tests | Added article-filtered retrieval, strict context-only prompts, insufficient-context behavior, citation deduplication, and mocked tests. |
 | 10 | DONE | Implement validated Fastify routes with tests | Added `.env` loading with validated fallbacks, dependency wiring, health/ingestion/chat routes, consistent errors, and route tests. |
 | 11 | DONE | Implement React workflow with UI tests | Implemented the frontend UI and integrated the backend APIs, including ingestion, summary, chat, responsive styling, loading, reset, and error states; AI assisted with tests and debugging. |
-| 12 | TODO | Containerize app, Ollama, Qdrant, and model initialization | One-command Compose stack with persistent volumes. |
+| 12 | DONE | Containerize app, Ollama, Qdrant, and model initialization | Added the application image and one-command Compose stack with health checks, model bootstrap, dependency ordering, and persistent volumes. |
 | 13 | TODO | Add and run real-stack integration test | Exercise real Ollama embedding/generation and Qdrant search. |
 | 14 | TODO | Reach at least 85% line coverage | Maintain meaningful behavioral tests. |
 | 15 | TODO | Verify Compose and end-to-end flow | Ingest a real article and verify grounded and unsupported answers. |
