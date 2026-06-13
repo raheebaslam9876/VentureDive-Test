@@ -9,7 +9,7 @@ milestone.
 | 2 | DONE | Design architecture and module contracts | AI proposed Fastify, React, Ollama, and Qdrant. Human feedback changed the default model to `qwen2.5:1.5b`. |
 | 3 | DONE | Decompose implementation into testable tasks | AI produced this sequence; implementation started after human approval. |
 | 4 | DONE | Scaffold repository and development tooling | Added TypeScript, Vite, Fastify, ESLint, Prettier, Vitest, coverage thresholds, environment example, and shared domain contracts. |
-| 5 | TODO | Implement URL safety, Wikipedia fetching, and parsing with tests | SSRF allowlist, bounded requests, extraction, and failures. |
+| 5 | DONE | Implement URL safety, Wikipedia fetching, and parsing with tests | AI assisted with the SSRF allowlist, bounded request adapter, parser, fixtures, and failure tests; human reviewed the accepted Wikipedia scope. |
 | 6 | TODO | Implement section-aware chunking with tests | Deterministic IDs, overlap, ordering, and metadata. |
 | 7 | TODO | Implement Ollama and Qdrant adapters with tests | Local HTTP contracts behind replaceable interfaces. |
 | 8 | TODO | Implement summarization and ingestion orchestration with tests | Bounded summarization and batched embeddings. |
