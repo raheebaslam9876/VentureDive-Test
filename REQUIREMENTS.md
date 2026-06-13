@@ -1,12 +1,3 @@
-# Requirements
-
-## Product Goal
-
-Build a small web application that accepts an English Wikipedia article URL,
-extracts its content, summarizes it with a locally deployed LLM, stores
-embedded chunks in a vector database, and answers questions strictly from
-retrieved article context.
-
 ## Functional Requirements
 
 1. Accept a Wikipedia article URL in a browser form.
@@ -66,7 +57,7 @@ retrieved article context.
 
 ### Model Selection
 
-The target laptop has an Intel i5-6300U, 8 GB RAM, and no useful discrete GPU.
+My laptop has an Intel i5-6300U, 8 GB RAM, and no useful discrete GPU.
 The default generation model is therefore `qwen2.5:1.5b`, quantized by Ollama.
 It provides substantially lower memory pressure than a 3B or 7B model. The
 local embedding model is `nomic-embed-text`. Model names remain configurable.

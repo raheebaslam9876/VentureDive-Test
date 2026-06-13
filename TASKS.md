@@ -25,7 +25,7 @@ milestone.
 
 ## Working Agreement
 
-- The AI agent supports planning, implementation, testing, debugging, and
+- The AI agent supports implementation, testing, debugging, and
   documentation.
 - Decisions from the candidate constrain scope, hardware defaults,
   presentation, and final acceptance. The candidate implemented the frontend

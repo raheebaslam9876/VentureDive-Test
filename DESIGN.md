@@ -2,7 +2,6 @@
 
 ## Architecture
 
-```text
 +----------------------+
 | React single-page UI |
 +----------+-----------+
@@ -120,6 +119,8 @@ Services depend on these contracts, not HTTP implementation details.
 Returns `{ "status": "ok" }`. Compose independently checks Qdrant and Ollama.
 
 ### `POST /api/articles/ingest`
+
+//Examples of requests and responses
 
 Request:
 
