@@ -14,7 +14,7 @@ milestone.
 | 7 | DONE | Implement Ollama and Qdrant adapters with tests | Added replaceable local HTTP adapters, collection lifecycle, article filtering, response validation, and mocked unit tests. |
 | 8 | DONE | Implement summarization and ingestion orchestration with tests | Added bounded map/reduce summarization, batched local embeddings, article replacement, and mocked orchestration tests. |
 | 9 | DONE | Implement grounded chat and citations with tests | Added article-filtered retrieval, strict context-only prompts, insufficient-context behavior, citation deduplication, and mocked tests. |
-| 10 | TODO | Implement validated Fastify routes with tests | Health, ingestion, chat, validation, and errors. |
+| 10 | DONE | Implement validated Fastify routes with tests | Added `.env` loading with validated fallbacks, dependency wiring, health/ingestion/chat routes, consistent errors, and route tests. |
 | 11 | TODO | Implement React workflow with UI tests | Human implemented the frontend UI and integrated the backend APIs; AI assisted with tests and later debugging. |
 | 12 | TODO | Containerize app, Ollama, Qdrant, and model initialization | One-command Compose stack with persistent volumes. |
 | 13 | TODO | Add and run real-stack integration test | Exercise real Ollama embedding/generation and Qdrant search. |
