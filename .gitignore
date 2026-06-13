@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+*.log
+coverage/*
+!coverage/coverage-summary.json
+!coverage/README.md
+.qdrant-data/
+.ollama-data/
+.DS_Store
