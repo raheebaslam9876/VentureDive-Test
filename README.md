@@ -61,6 +61,26 @@ docker compose down --volumes
 Only `https://en.wikipedia.org/wiki/...` article pages are accepted. The app
 does not use hosted inference APIs.
 
+## Working Screenshots
+
+The [`screenshots`](screenshots/) directory contains manually captured evidence
+from the containerized application running at `http://localhost:3000`:
+
+| Screenshot                       | Demonstrates                                            |
+| -------------------------------- | ------------------------------------------------------- |
+| [img1.PNG](screenshots/img1.PNG) | Landing page and Wikipedia URL input                    |
+| [img2.PNG](screenshots/img2.PNG) | Rejection of a non-Wikipedia URL                        |
+| [img3.PNG](screenshots/img3.PNG) | Generated article summary and indexed chunk count       |
+| [img4.PNG](screenshots/img4.PNG) | Chat interface ready for article questions              |
+| [img5.PNG](screenshots/img5.PNG) | Retrieval and local answer generation in progress       |
+| [img6.PNG](screenshots/img6.PNG) | Grounded answer with a source citation                  |
+| [img7.PNG](screenshots/img7.PNG) | Insufficient-context response for an unrelated question |
+| [img8.PNG](screenshots/img8.PNG) | Successful ingestion and summary of a second article    |
+| [img9.PNG](screenshots/img9.PNG) | Grounded answer and citation for the second article     |
+
+These images are supporting evidence only. Reviewers can reproduce the same
+workflow by starting the stack and following **Use the Application** above.
+
 ## Local Development
 
 Prerequisites:
