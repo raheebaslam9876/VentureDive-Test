@@ -11,7 +11,7 @@ milestone.
 | 4 | DONE | Scaffold repository and development tooling | Added TypeScript, Vite, Fastify, ESLint, Prettier, Vitest, coverage thresholds, environment example, and shared domain contracts. |
 | 5 | DONE | Implement URL safety, Wikipedia fetching, and parsing with tests | AI assisted with the SSRF allowlist, bounded request adapter, parser, fixtures, and failure tests; human reviewed the accepted Wikipedia scope. |
 | 6 | DONE | Implement section-aware chunking with tests | Added deterministic IDs, section metadata, bounded overlap, ordering, and long-text behavior tests. |
-| 7 | TODO | Implement Ollama and Qdrant adapters with tests | Local HTTP contracts behind replaceable interfaces. |
+| 7 | DONE | Implement Ollama and Qdrant adapters with tests | Added replaceable local HTTP adapters, collection lifecycle, article filtering, response validation, and mocked unit tests. |
 | 8 | TODO | Implement summarization and ingestion orchestration with tests | Bounded summarization and batched embeddings. |
 | 9 | TODO | Implement grounded chat and citations with tests | Article-filtered retrieval and source citations. |
 | 10 | TODO | Implement validated Fastify routes with tests | Health, ingestion, chat, validation, and errors. |
