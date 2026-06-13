@@ -1,0 +1,35 @@
+# Execution Log
+
+This file is updated in the same commit as each meaningful implementation
+milestone.
+
+| # | Status | Task | AI / Human Decision Notes |
+|---|---|---|---|
+| 1 | DONE | Interpret requirements and resolve scope | AI drafted `REQUIREMENTS.md`; human supplied hardware constraints and approved the implementation direction. |
+| 2 | DONE | Design architecture and module contracts | AI proposed Fastify, React, Ollama, and Qdrant. Human feedback changed the default model to `qwen2.5:1.5b`. |
+| 3 | DONE | Decompose implementation into testable tasks | AI produced this sequence; implementation started after human approval. |
+| 4 | TODO | Scaffold repository and development tooling | TypeScript, Vite, Fastify, ESLint, Prettier, Vitest, and coverage configuration. |
+| 5 | TODO | Implement URL safety, Wikipedia fetching, and parsing with tests | SSRF allowlist, bounded requests, extraction, and failures. |
+| 6 | TODO | Implement section-aware chunking with tests | Deterministic IDs, overlap, ordering, and metadata. |
+| 7 | TODO | Implement Ollama and Qdrant adapters with tests | Local HTTP contracts behind replaceable interfaces. |
+| 8 | TODO | Implement summarization and ingestion orchestration with tests | Bounded summarization and batched embeddings. |
+| 9 | TODO | Implement grounded chat and citations with tests | Article-filtered retrieval and source citations. |
+| 10 | TODO | Implement validated Fastify routes with tests | Health, ingestion, chat, validation, and errors. |
+| 11 | TODO | Implement React workflow with UI tests | Human implemented the frontend UI and integrated the backend APIs; AI assisted with tests and later debugging. |
+| 12 | TODO | Containerize app, Ollama, Qdrant, and model initialization | One-command Compose stack with persistent volumes. |
+| 13 | TODO | Add and run real-stack integration test | Exercise real Ollama embedding/generation and Qdrant search. |
+| 14 | TODO | Reach at least 85% line coverage | Maintain meaningful behavioral tests. |
+| 15 | TODO | Verify Compose and end-to-end flow | Ingest a real article and verify grounded and unsupported answers. |
+| 16 | TODO | Finalize documentation and repository audit | Run quality, security, build, and documentation checks. |
+| 17 | TODO | Fix local-model timeout on low-spec CPU | Diagnose using runtime logs and add a regression test. |
+
+## Working Agreement
+
+- The AI agent supports planning, implementation, testing, debugging, and
+  documentation.
+- Human decisions constrain scope, hardware defaults, presentation, and final
+  acceptance. The human implemented the frontend UI and API integration.
+- Tests are committed with the behavior they verify rather than added only at
+  the end.
+- Hosted models may assist development, but the running application uses only
+  local Ollama inference.
