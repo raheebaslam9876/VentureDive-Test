@@ -10,7 +10,7 @@ milestone.
 | 3 | DONE | Decompose implementation into testable tasks | AI produced this sequence; implementation started after human approval. |
 | 4 | DONE | Scaffold repository and development tooling | Added TypeScript, Vite, Fastify, ESLint, Prettier, Vitest, coverage thresholds, environment example, and shared domain contracts. |
 | 5 | DONE | Implement URL safety, Wikipedia fetching, and parsing with tests | AI assisted with the SSRF allowlist, bounded request adapter, parser, fixtures, and failure tests; human reviewed the accepted Wikipedia scope. |
-| 6 | TODO | Implement section-aware chunking with tests | Deterministic IDs, overlap, ordering, and metadata. |
+| 6 | DONE | Implement section-aware chunking with tests | Added deterministic IDs, section metadata, bounded overlap, ordering, and long-text behavior tests. |
 | 7 | TODO | Implement Ollama and Qdrant adapters with tests | Local HTTP contracts behind replaceable interfaces. |
 | 8 | TODO | Implement summarization and ingestion orchestration with tests | Bounded summarization and batched embeddings. |
 | 9 | TODO | Implement grounded chat and citations with tests | Article-filtered retrieval and source citations. |
