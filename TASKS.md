@@ -12,7 +12,7 @@ milestone.
 | 5 | DONE | Implement URL safety, Wikipedia fetching, and parsing with tests | AI assisted with the SSRF allowlist, bounded request adapter, parser, fixtures, and failure tests; human reviewed the accepted Wikipedia scope. |
 | 6 | DONE | Implement section-aware chunking with tests | Added deterministic IDs, section metadata, bounded overlap, ordering, and long-text behavior tests. |
 | 7 | DONE | Implement Ollama and Qdrant adapters with tests | Added replaceable local HTTP adapters, collection lifecycle, article filtering, response validation, and mocked unit tests. |
-| 8 | TODO | Implement summarization and ingestion orchestration with tests | Bounded summarization and batched embeddings. |
+| 8 | DONE | Implement summarization and ingestion orchestration with tests | Added bounded map/reduce summarization, batched local embeddings, article replacement, and mocked orchestration tests. |
 | 9 | TODO | Implement grounded chat and citations with tests | Article-filtered retrieval and source citations. |
 | 10 | TODO | Implement validated Fastify routes with tests | Health, ingestion, chat, validation, and errors. |
 | 11 | TODO | Implement React workflow with UI tests | Human implemented the frontend UI and integrated the backend APIs; AI assisted with tests and later debugging. |
