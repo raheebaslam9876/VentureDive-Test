@@ -18,7 +18,7 @@ milestone.
 | 11 | DONE | Implement React workflow with UI tests | Implemented the frontend UI and integrated the backend APIs, including ingestion, summary, chat, responsive styling, loading, reset, and error states; AI assisted with tests and debugging. |
 | 12 | DONE | Containerize app, Ollama, Qdrant, and model initialization | Added the application image and one-command Compose stack with health checks, model bootstrap, dependency ordering, and persistent volumes. |
 | 13 | DONE | Add and run real-stack integration test | Added an opt-in test for real Ollama embedding/generation plus Qdrant replacement, filtering, and search. |
-| 14 | TODO | Reach at least 85% line coverage | Maintain meaningful behavioral tests. |
+| 14 | DONE | Reach at least 85% line coverage | 63 behavioral tests pass with 96.73% line coverage; the generated summary is committed and the HTML report can be regenerated with `npm run coverage`. |
 | 15 | TODO | Verify Compose and end-to-end flow | Ingest a real article and verify grounded and unsupported answers. |
 | 16 | TODO | Finalize documentation and repository audit | Run quality, security, build, and documentation checks. |
 | 17 | TODO | Fix local-model timeout on low-spec CPU | Diagnose using runtime logs and add a regression test. |
